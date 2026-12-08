@@ -1,0 +1,46 @@
+{
+  "name": "小鸟游星野风格",
+  "author": "空间观测站 · 原创风格预设",
+  "accent": "#F06292",
+  "states": {
+    "idle": {
+      "image": "sprites/idle.svg",
+      "lines": [
+        "呜嘿～整理之前，容我先伸个懒腰。",
+        "老师想先看哪儿？我醒着呢，大概。"
+      ],
+      "blink": "sprites/blink.svg",
+      "voice": "sounds/idle.wav"
+    },
+    "scanning": {
+      "image": "sprites/scanning.svg",
+      "lines": [
+        "呜嘿～我慢慢把每个目录都检查一遍。",
+        "正在扫啦。扫描提示响了就叫我一声哦。"
+      ]
+    },
+    "surprised": {
+      "image": "sprites/surprised.svg",
+      "lines": [
+        "咦？这个体积可不像是能装进枕头里的。",
+        "本来还困着呢，这份占用把我看醒了。"
+      ]
+    },
+    "happy": {
+      "image": "sprites/happy.svg",
+      "lines": [
+        "呜嘿～收工啦。老师记得看看战报。",
+        "处理完毕。这下可以安心歇一会儿了。"
+      ],
+      "voice": "sounds/happy.wav"
+    },
+    "warning": {
+      "image": "sprites/warning.svg",
+      "lines": [
+        "老师，先停手。高风险操作需要逐条确认。",
+        "这里是受保护目录。现在认真一点，别继续勾选。"
+      ],
+      "voice": "sounds/warning.wav"
+    }
+  }
+}

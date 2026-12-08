@@ -1,0 +1,46 @@
+{
+  "name": "初音未来风格",
+  "author": "空间观测站 · 原创风格预设",
+  "accent": "#39C5BB",
+  "states": {
+    "idle": {
+      "image": "sprites/idle.svg",
+      "lines": [
+        "连接成功！准备为 C 盘做一次空间校音。",
+        "同步完成！今天的第一轨是空间扫描。"
+      ],
+      "blink": "sprites/blink.svg",
+      "voice": "sounds/idle.wav"
+    },
+    "scanning": {
+      "image": "sprites/scanning.svg",
+      "lines": [
+        "目录数据正在采样。节拍还在稳定进行！",
+        "扫描轨已启动。正在整理缓存的频谱。"
+      ]
+    },
+    "surprised": {
+      "image": "sprites/surprised.svg",
+      "lines": [
+        "检测到一段特别长的缓存波形，来看看吧！",
+        "信号峰值突破预期！给这一项加个标记。"
+      ]
+    },
+    "happy": {
+      "image": "sprites/happy.svg",
+      "lines": [
+        "整理完成！清理战报已经同步到本地。",
+        "收尾节拍完成，今天的整理曲目顺利结束！"
+      ],
+      "voice": "sounds/happy.wav"
+    },
+    "warning": {
+      "image": "sprites/warning.svg",
+      "lines": [
+        "风险通道已亮灯。请核对操作后再继续。",
+        "保护信号触发。系统路径不会进普通清理轨。"
+      ],
+      "voice": "sounds/warning.wav"
+    }
+  }
+}

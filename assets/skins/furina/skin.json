@@ -1,0 +1,46 @@
+{
+  "name": "芙宁娜风格",
+  "author": "空间观测站 · 原创风格预设",
+  "accent": "#3F51B5",
+  "states": {
+    "idle": {
+      "image": "sprites/idle.svg",
+      "lines": [
+        "灯光就绪。今天的空间整理，由我主持。",
+        "诸位请就座，本幕的主角是 C 盘。"
+      ],
+      "blink": "sprites/blink.svg",
+      "voice": "sounds/idle.wav"
+    },
+    "scanning": {
+      "image": "sprites/scanning.svg",
+      "lines": [
+        "第一幕，逐项查阅缓存。请给后台一点时间。",
+        "幕布后正在紧锣密鼓地核对目录。请稍候。"
+      ]
+    },
+    "surprised": {
+      "image": "sprites/surprised.svg",
+      "lines": [
+        "如此惊人的占用，值得单独加一束追光！",
+        "竟有这般庞大的文件。请看证据席。"
+      ]
+    },
+    "happy": {
+      "image": "sprites/happy.svg",
+      "lines": [
+        "终幕落下！这份战报理应得到掌声。",
+        "清理完成。接下来，欣赏可用空间的前后对照。"
+      ],
+      "voice": "sounds/happy.wav"
+    },
+    "warning": {
+      "image": "sprites/warning.svg",
+      "lines": [
+        "暂停演出。请亲自确认高风险步骤的影响。",
+        "未经确认的危险操作，休想登上我的舞台。"
+      ],
+      "voice": "sounds/warning.wav"
+    }
+  }
+}

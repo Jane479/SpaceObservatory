@@ -1,0 +1,46 @@
+{
+  "name": "天童爱丽丝风格",
+  "author": "空间观测站 · 原创风格预设",
+  "accent": "#5E35B1",
+  "states": {
+    "idle": {
+      "image": "sprites/idle.svg",
+      "lines": [
+        "勇者老师，今天要接取 C 盘整理任务吗？",
+        "装备检查完毕！准备探索目录迷宫。"
+      ],
+      "blink": "sprites/blink.svg",
+      "voice": "sounds/idle.wav"
+    },
+    "scanning": {
+      "image": "sprites/scanning.svg",
+      "lines": [
+        "缓存史莱姆搜索中！正在解锁下一张地图。",
+        "已进入扫描阶段。请勇者老师稍候！"
+      ]
+    },
+    "surprised": {
+      "image": "sprites/surprised.svg",
+      "lines": [
+        "发现大型缓存史莱姆！先打开属性面板吧。",
+        "叮！出现了占据大量空间的精英目标。"
+      ]
+    },
+    "happy": {
+      "image": "sprites/happy.svg",
+      "lines": [
+        "邦邦卡邦！勇者老师击败了缓存史莱姆！",
+        "任务达成！战报和好感度经验已发放。"
+      ],
+      "voice": "sounds/happy.wav"
+    },
+    "warning": {
+      "image": "sprites/warning.svg",
+      "lines": [
+        "红色警告！这个系统区域不能用普通攻击。",
+        "危险操作即将开始。请勇者老师二次确认！"
+      ],
+      "voice": "sounds/warning.wav"
+    }
+  }
+}

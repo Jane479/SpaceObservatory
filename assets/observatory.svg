@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#183160"/>
+      <stop offset="1" stop-color="#372062"/>
+    </linearGradient>
+  </defs>
+  <rect x="9" y="9" width="238" height="238" rx="53" fill="url(#night)"/>
+  <ellipse cx="130" cy="133" rx="101" ry="44" fill="none" stroke="#68E5F5" stroke-width="10"
+           transform="rotate(-26 130 133)" opacity=".56"/>
+  <rect x="66" y="85" width="123" height="87" rx="20" fill="#ECF5FF"/>
+  <path d="M77 140h101v13a8 8 0 0 1-8 8H85a8 8 0 0 1-8-8z" fill="#C9DAFF"/>
+  <path d="M87 118h43" stroke="#557CD2" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="161" cy="142" r="7.5" fill="#655AE0"/>
+  <path d="M41 175c36 6 133-36 182-84" fill="none" stroke="#80F5FF" stroke-width="9"
+        stroke-linecap="round"/>
+  <path d="M195 34l7 13 14 7-14 6-7 14-7-14-14-6 14-7z" fill="#F9EEA1"/>
+</svg>

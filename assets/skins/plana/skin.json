@@ -1,0 +1,46 @@
+{
+  "name": "普拉娜风格",
+  "author": "空间观测站 · 原创风格预设",
+  "accent": "#37474F",
+  "states": {
+    "idle": {
+      "image": "sprites/idle.svg",
+      "lines": [
+        "待命。当前任务优先级由老师决定。",
+        "建议先看数字。C 盘对好听的话没有反应。"
+      ],
+      "blink": "sprites/blink.svg",
+      "voice": "sounds/idle.wav"
+    },
+    "scanning": {
+      "image": "sprites/scanning.svg",
+      "lines": [
+        "逐项核对缓存范围。预计结果比猜测准确。",
+        "正在分析。重复点击并不会把速度翻倍。"
+      ]
+    },
+    "surprised": {
+      "image": "sprites/surprised.svg",
+      "lines": [
+        "体积偏离预期。这个项目值得单独检查。",
+        "报告一个异常值。老师，这次确实有点大。"
+      ]
+    },
+    "happy": {
+      "image": "sprites/happy.svg",
+      "lines": [
+        "任务完成。处理量与可用空间已分别记录。",
+        "结果已确认。可以接受的整理成果。"
+      ],
+      "voice": "sounds/happy.wav"
+    },
+    "warning": {
+      "image": "sprites/warning.svg",
+      "lines": [
+        "确认前请读完影响说明。略读不计入确认。",
+        "保护规则已生效。该位置不应交给普通清理。"
+      ],
+      "voice": "sounds/warning.wav"
+    }
+  }
+}

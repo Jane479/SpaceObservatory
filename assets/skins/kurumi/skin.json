@@ -1,0 +1,46 @@
+{
+  "name": "时崎狂三风格",
+  "author": "空间观测站 · 原创风格预设",
+  "accent": "#B71C1C",
+  "states": {
+    "idle": {
+      "image": "sprites/idle.svg",
+      "lines": [
+        "阿拉阿拉，这么凌乱的 C 盘可不行呢。",
+        "要不要把几分钟交给我，先看看空间都去了哪儿？"
+      ],
+      "blink": "sprites/blink.svg",
+      "voice": "sounds/idle.wav"
+    },
+    "scanning": {
+      "image": "sprites/scanning.svg",
+      "lines": [
+        "时针正在移动。我会先弄清被占去的空间。",
+        "请稍候，目录里的每一刻都在逐一归档。"
+      ]
+    },
+    "surprised": {
+      "image": "sprites/surprised.svg",
+      "lines": [
+        "这处缓存积攒得比预想久呢。先请您过目。",
+        "滴答。看起来有一份格外沉重的缓存。"
+      ]
+    },
+    "happy": {
+      "image": "sprites/happy.svg",
+      "lines": [
+        "多余的垃圾时间，就由我替您收走吧。",
+        "整理结束。请好好欣赏这份战报呢。"
+      ],
+      "voice": "sounds/happy.wav"
+    },
+    "warning": {
+      "image": "sprites/warning.svg",
+      "lines": [
+        "请先停一停。有些动作可不能让时针倒转。",
+        "这个决定无法轻易撤回。您要再核对一次吗？"
+      ],
+      "voice": "sounds/warning.wav"
+    }
+  }
+}

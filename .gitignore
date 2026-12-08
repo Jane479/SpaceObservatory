@@ -1,0 +1,10 @@
+/work/
+/venv/
+/data/
+/outputs/
+/assets/skins/arona/
+/assets/skins/anya/
+/assets/skins/default_skin/
+/assets/skins/unit2b/
+__pycache__/
+*.py[cod]

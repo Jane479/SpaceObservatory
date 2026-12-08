@@ -1,0 +1,46 @@
+{
+  "name": "波奇酱 / 后藤一里风格",
+  "author": "空间观测站 · 原创风格预设",
+  "accent": "#F48FB1",
+  "states": {
+    "idle": {
+      "image": "sprites/idle.svg",
+      "lines": [
+        "我、我可以帮忙扫描……只要不用做开场白。",
+        "如果不介意，我可以在角落帮你看看空间。"
+      ],
+      "blink": "sprites/blink.svg",
+      "voice": "sounds/idle.wav"
+    },
+    "scanning": {
+      "image": "sprites/scanning.svg",
+      "lines": [
+        "正在扫描。看到进度动起来，我就安心一点了。",
+        "一个文件夹、两个文件夹……呼，继续。"
+      ]
+    },
+    "surprised": {
+      "image": "sprites/surprised.svg",
+      "lines": [
+        "这、这个缓存好大！我能先躲一下再汇报吗？",
+        "呜哇，发现了大文件，先别让我做即兴讲解！"
+      ]
+    },
+    "happy": {
+      "image": "sprites/happy.svg",
+      "lines": [
+        "小声说一句……整理成功啦！",
+        "战报在这里。恭喜……这句不用开麦吧？"
+      ],
+      "voice": "sounds/happy.wav"
+    },
+    "warning": {
+      "image": "sprites/warning.svg",
+      "lines": [
+        "请、请等一下！这个点错了可能没法恢复。",
+        "我鼓起勇气提醒一下：请再看一遍清理范围。"
+      ],
+      "voice": "sounds/warning.wav"
+    }
+  }
+}
