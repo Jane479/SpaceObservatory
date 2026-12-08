@@ -61,7 +61,7 @@ class SkinTests(unittest.TestCase):
     def test_all_presets_include_five_distinct_original_poses(self):
         skins, errors = discover(AppPaths(RESOURCES, RESOURCES))
         self.assertFalse(errors)
-        self.assertEqual(9, len(PRESETS))
+        self.assertEqual(8, len(PRESETS))
         self.assertEqual(DEFAULT_SKIN_KEY, Settings().skin)
         self.assertEqual([p.key for p in PRESETS], list(skins))
         for preset in PRESETS:

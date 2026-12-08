@@ -29,6 +29,8 @@ def smoke_skins(window: MainWindow, runtime: AppPaths) -> None:
             if window.skin_errors:
                 raise RuntimeError("\n".join(window.skin_errors))
             window._refresh_settings()
+        if choice.findData("builtin:miku") >= 0 or choice.findData("external:miku") >= 0:
+            raise RuntimeError("The removed Miku preset is still selectable.")
         for preset in PRESETS:
             index = choice.findData(preset.key)
             if index < 0:
